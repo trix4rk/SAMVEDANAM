@@ -84,24 +84,27 @@ const HomePage = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800/50">
-        <nav className="container mx-auto px-4 py-4">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-xl border-b border-slate-800/50">
+        <nav className="container mx-auto px-4 py-3">
           <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <Building2 className="h-8 w-8 text-amber-500" />
-              <div>
-                <h1 className="text-xl font-bold text-white">Samvedanam</h1>
-                <p className="text-xs text-slate-400">Consulting & Learning Solutions</p>
-              </div>
-            </div>
-            <div className="hidden md:flex items-center space-x-8">
-              <a href="#services" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Services</a>
-              <a href="#approach" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Approach</a>
+            <a href="/" className="flex items-center">
+              <img 
+                src="https://samvedanam.com/wp-content/uploads/2025/09/SMVDM_Logo_V2.1-2048x297.png" 
+                alt="Samvedanam Logo" 
+                className="h-12 w-auto"
+              />
+            </a>
+            <div className="hidden lg:flex items-center space-x-6">
+              <a href="/" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Home</a>
+              <a href="#investment-banking" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Investment Banking</a>
+              <a href="#business-advisory" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Business Advisory</a>
+              <a href="#approach" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Our Approach</a>
               <a href="#team" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Team</a>
-              <a href="#testimonials" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Testimonials</a>
+              <a href="#testimonials" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Client Speak</a>
+              <a href="#blog" className="text-slate-300 hover:text-amber-500 transition-colors text-sm font-medium">Blog</a>
               <a href="#contact">
                 <Button className="bg-amber-600 hover:bg-amber-700 text-white">
-                  Get Started
+                  Contact Us
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </a>
