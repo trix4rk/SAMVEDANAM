@@ -704,25 +704,23 @@ const HomePage = () => {
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <Building2 className="h-8 w-8 text-amber-500" />
-                <div>
-                  <h3 className="text-lg font-bold text-white">Samvedanam</h3>
-                  <p className="text-xs text-slate-400">Consulting & Learning Solutions</p>
-                </div>
-              </div>
+              <img 
+                src="https://samvedanam.com/wp-content/uploads/2025/09/SMVDM_Logo_V2.1-2048x297.png" 
+                alt="Samvedanam Logo" 
+                className="h-10 w-auto mb-4"
+              />
               <p className="text-slate-400 text-sm leading-relaxed">
                 Your trusted partner for investment banking and business advisory services.
               </p>
             </div>
             
             <div>
-              <h4 className="text-white font-semibold mb-4">Services</h4>
+              <h4 className="text-white font-semibold mb-4">Investment Banking</h4>
               <ul className="space-y-2 text-slate-400 text-sm">
-                <li><a href="#services" className="hover:text-amber-500 transition-colors">Investment Banking</a></li>
-                <li><a href="#services" className="hover:text-amber-500 transition-colors">M&A Advisory</a></li>
-                <li><a href="#services" className="hover:text-amber-500 transition-colors">Fund Raising</a></li>
-                <li><a href="#services" className="hover:text-amber-500 transition-colors">Business Advisory</a></li>
+                <li><a href="#investment-banking" className="hover:text-amber-500 transition-colors">Seed Funding (0 to 1)</a></li>
+                <li><a href="#investment-banking" className="hover:text-amber-500 transition-colors">M&A Advisory (1 to 10)</a></li>
+                <li><a href="#business-advisory" className="hover:text-amber-500 transition-colors">Business Advisory</a></li>
+                <li><a href="#business-advisory" className="hover:text-amber-500 transition-colors">Market Research</a></li>
               </ul>
             </div>
             
@@ -731,7 +729,8 @@ const HomePage = () => {
               <ul className="space-y-2 text-slate-400 text-sm">
                 <li><a href="#team" className="hover:text-amber-500 transition-colors">Our Team</a></li>
                 <li><a href="#approach" className="hover:text-amber-500 transition-colors">Our Approach</a></li>
-                <li><a href="#testimonials" className="hover:text-amber-500 transition-colors">Testimonials</a></li>
+                <li><a href="#testimonials" className="hover:text-amber-500 transition-colors">Client Speak</a></li>
+                <li><a href="#blog" className="hover:text-amber-500 transition-colors">Blog</a></li>
                 <li><a href="#contact" className="hover:text-amber-500 transition-colors">Contact</a></li>
               </ul>
             </div>
