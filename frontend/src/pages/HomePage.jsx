@@ -464,7 +464,7 @@ const HomePage = () => {
       </section>
 
       {/* Blog Section */}
-      <section className="py-24 bg-gradient-to-b from-slate-950 to-slate-900">
+      <section id="blog" className="py-24 bg-gradient-to-b from-slate-950 to-slate-900">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <Badge className="mb-4 bg-amber-500/10 text-amber-500 border-amber-500/20">Insights</Badge>
