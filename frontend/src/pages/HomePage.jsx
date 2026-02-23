@@ -164,20 +164,20 @@ const HomePage = () => {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-24 bg-slate-900/50">
+      <section id="investment-banking" className="py-24 bg-slate-900/50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <Badge className="mb-4 bg-amber-500/10 text-amber-500 border-amber-500/20">Our Services</Badge>
+            <Badge className="mb-4 bg-amber-500/10 text-amber-500 border-amber-500/20">Investment Banking</Badge>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-              Investment Banking & Advisory Solutions
+              Capital Solutions for Every Growth Stage
             </h2>
             <p className="text-xl text-slate-400 max-w-3xl mx-auto">
-              Comprehensive financial advisory services tailored to your growth stage
+              From seed funding to strategic M&A, we guide your capital journey
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            {servicesData.map((service, index) => (
+          <div className="grid md:grid-cols-2 gap-8 mb-24">
+            {servicesData.slice(0, 2).map((service, index) => (
               <Card key={service.id} className="bg-slate-800/50 border-slate-700 backdrop-blur-sm hover:bg-slate-800/70 transition-all group">
                 <CardHeader>
                   <div className="h-48 rounded-lg overflow-hidden mb-4">
@@ -220,6 +220,61 @@ const HomePage = () => {
                 </CardContent>
               </Card>
             ))}
+          </div>
+
+          {/* Business Advisory Section */}
+          <div id="business-advisory" className="mt-16">
+            <div className="text-center mb-16">
+              <Badge className="mb-4 bg-amber-500/10 text-amber-500 border-amber-500/20">Business Advisory</Badge>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+                Strategy Elevate - Integrated Advisory Services
+              </h2>
+              <p className="text-xl text-slate-400 max-w-3xl mx-auto">
+                Comprehensive advisory covering deal advisory, growth strategy, and market research
+              </p>
+            </div>
+
+            <Card className="bg-slate-800/50 border-slate-700 backdrop-blur-sm hover:bg-slate-800/70 transition-all group max-w-4xl mx-auto">
+              <CardHeader>
+                <div className="h-64 rounded-lg overflow-hidden mb-4">
+                  <img 
+                    src={servicesData[2].image} 
+                    alt={servicesData[2].title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                </div>
+                <Badge className="mb-3 bg-slate-700 text-slate-300 w-fit">{servicesData[2].phase}</Badge>
+                <CardTitle className="text-2xl text-white mb-2">{servicesData[2].title}</CardTitle>
+                <CardDescription className="text-amber-500 font-medium">{servicesData[2].subtitle}</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p className="text-slate-400 mb-6">{servicesData[2].description}</p>
+                
+                <div className="mb-6">
+                  <div className="flex flex-wrap gap-2">
+                    {servicesData[2].types.map((type, idx) => (
+                      <Badge key={idx} variant="outline" className="border-amber-500/30 text-amber-500">
+                        {type}
+                      </Badge>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-3 mb-6">
+                  {servicesData[2].features.map((feature, idx) => (
+                    <div key={idx} className="flex items-center text-slate-300 text-sm">
+                      <CheckCircle2 className="h-4 w-4 text-amber-500 mr-2 flex-shrink-0" />
+                      {feature}
+                    </div>
+                  ))}
+                </div>
+
+                <Button className="w-full bg-slate-700 hover:bg-slate-600 text-white group">
+                  Learn More
+                  <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                </Button>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
