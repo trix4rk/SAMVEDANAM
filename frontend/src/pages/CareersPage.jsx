@@ -6,6 +6,8 @@ import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
 import { Badge } from '../components/ui/badge';
 import { toast } from 'sonner';
+import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 const CareersPage = () => {
   const [applicationForm, setApplicationForm] = useState({
@@ -115,7 +117,8 @@ const CareersPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 flex flex-col">
+      <Header />
       {/* Hero Section */}
       <section className="pt-32 pb-24">
         <div className="container mx-auto px-4">
@@ -317,6 +320,7 @@ const CareersPage = () => {
           </div>
         </div>
       </section>
+      <Footer />
     </div>
   );
 };

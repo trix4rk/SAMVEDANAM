@@ -3,6 +3,8 @@ import { ArrowRight, Target, TrendingUp, Users, CheckCircle2, DollarSign, FileTe
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
+import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 const FundraisingPage = () => {
   const segments = [
@@ -86,7 +88,8 @@ const FundraisingPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 flex flex-col">
+      <Header />
       {/* Hero Section */}
       <section className="pt-32 pb-24">
         <div className="container mx-auto px-4">
@@ -216,6 +219,7 @@ const FundraisingPage = () => {
           </Card>
         </div>
       </section>
+      <Footer />
     </div>
   );
 };

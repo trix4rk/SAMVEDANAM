@@ -3,6 +3,8 @@ import { Lock, Mail } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
 import { Input } from '../components/ui/input';
+import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 const ClientLoginPage = () => {
   const [loginForm, setLoginForm] = useState({
@@ -19,8 +21,10 @@ const ClientLoginPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 flex items-center justify-center p-4">
-      <div className="w-full max-w-md">
+    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 flex flex-col">
+      <Header />
+      <div className="flex-grow flex items-center justify-center p-4">
+        <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <img 
             src="https://samvedanam.com/wp-content/uploads/2025/09/SMVDM_Logo_V2.1-2048x297.png" 
@@ -108,7 +112,7 @@ const ClientLoginPage = () => {
           </CardContent>
         </Card>
 
-        <div className="mt-6 text-center">
+        <div className="text-center mt-6">
           <Button 
             variant="ghost" 
             className="text-slate-400 hover:text-white"
@@ -118,6 +122,8 @@ const ClientLoginPage = () => {
           </Button>
         </div>
       </div>
+    </div>
+      <Footer />
     </div>
   );
 };

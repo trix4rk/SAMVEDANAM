@@ -6,6 +6,8 @@ import { Badge } from '../components/ui/badge';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
 import { toast } from 'sonner';
+import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 const LiveDealsPage = () => {
   const [showInterestForm, setShowInterestForm] = useState(false);
@@ -69,7 +71,8 @@ const LiveDealsPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 flex flex-col">
+      <Header />
       {/* Hero Section */}
       <section className="pt-32 pb-24">
         <div className="container mx-auto px-4">
@@ -223,6 +226,7 @@ const LiveDealsPage = () => {
           </Card>
         </div>
       )}
+      <Footer />
     </div>
   );
 };
